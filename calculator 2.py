@@ -1,0 +1,6 @@
+x=input  ("enter first no.")
+y=input  ("enter second no.")
+print("addition of these numbers is",int(x)+int(y))
+print("subtraction of these numbers is",int(x)-int(y))
+print("multiplication of these numbers is",int(x)*int(y))
+print("division of these numbers is",int(x)/int(y))
